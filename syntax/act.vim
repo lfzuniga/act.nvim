@@ -10,7 +10,8 @@ syntax keyword actKeyword namespace template function macro interface
 
 " Language constructs
 syntax keyword actImport import export open
-syntax keyword actKeyword chp prs hse dataflow sizing spec methods
+syntax keyword actSublanguage chp prs hse dataflow sizing spec
+syntax keyword actKeyword methods
 syntax keyword actKeyword else skip
 
 " Built-in types
@@ -43,5 +44,6 @@ highlight default link actString String
 highlight default link actComment Comment
 highlight default link actTodo Todo
 highlight default link actImport Include
+highlight default link actSublanguage Structure
 
 let b:current_syntax = "act"
