@@ -6,7 +6,7 @@ endif
 
 " Declarations
 syntax keyword actKeyword defproc defchan deftype defcell
-syntax keyword actKeyword namespace template function macro
+syntax keyword actKeyword namespace template function macro interface
 
 " Language constructs
 syntax keyword actKeyword import export open
