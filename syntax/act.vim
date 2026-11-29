@@ -9,7 +9,7 @@ syntax keyword actKeyword defproc defchan deftype defcell
 syntax keyword actKeyword namespace template function macro interface
 
 " Language constructs
-syntax keyword actKeyword import export open
+syntax keyword actImport import export open
 syntax keyword actKeyword chp prs hse dataflow sizing spec methods
 syntax keyword actKeyword else skip
 
@@ -42,5 +42,6 @@ highlight default link actFloat Float
 highlight default link actString String
 highlight default link actComment Comment
 highlight default link actTodo Todo
+highlight default link actImport Include
 
 let b:current_syntax = "act"
