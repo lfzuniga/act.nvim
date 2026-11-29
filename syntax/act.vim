@@ -34,6 +34,8 @@ syntax keyword actTodo TODO FIXME XXX contained
 syntax match actComment /\/\/.*/ contains=actTodo
 syntax region actComment start=/\/\*/ end=/\*\// contains=actTodo
 
+syntax match actDelimiter /:/
+
 " Existing colorscheme groups
 highlight default link actKeyword Keyword
 highlight default link actType Type
@@ -45,5 +47,6 @@ highlight default link actComment Comment
 highlight default link actTodo Todo
 highlight default link actImport Include
 highlight default link actSublanguage Structure
+highlight default link actDelimiter Delimiter
 
 let b:current_syntax = "act"
