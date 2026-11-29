@@ -35,6 +35,7 @@ syntax match actComment /\/\/.*/ contains=actTodo
 syntax region actComment start=/\/\*/ end=/\*\// contains=actTodo
 
 syntax match actDelimiter /:/
+syntax match actDelimiter /->/
 
 " Existing colorscheme groups
 highlight default link actKeyword Keyword
