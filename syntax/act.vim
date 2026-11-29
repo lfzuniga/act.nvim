@@ -4,24 +4,43 @@ if exists("b:current_syntax")
   finish
 endif
 
-" Definitions
+" Declarations
 syntax keyword actKeyword defproc defchan deftype defcell
+syntax keyword actKeyword namespace template function macro
+
+" Language constructs
+syntax keyword actKeyword import export open
+syntax keyword actKeyword chp prs hse dataflow sizing spec methods
+syntax keyword actKeyword else skip
 
 " Built-in types
 syntax keyword actType int bool chan enum
 syntax keyword actType pint pbool preal ptype
 
+" Boolean constants
+syntax keyword actBoolean true false
+
 " Numbers
+syntax match actNumber /\<0[xX]\x\+\>/
 syntax match actNumber /\<\d\+\>/
+syntax match actFloat /\<\d\+\.\d\+\%([eE][+-]\?\d\+\)\?\>/
+
+" Strings
+syntax region actString start=/"/ skip=/\\./ end=/"/
 
 " Comments
-syntax match actComment "//.*"
-syntax region actComment start="/\*" end="\*/"
+syntax keyword actTodo TODO FIXME XXX contained
+syntax match actComment /\/\/.*/ contains=actTodo
+syntax region actComment start=/\/\*/ end=/\*\// contains=actTodo
 
-" Inherit colors from the active colorscheme
+" Existing colorscheme groups
 highlight default link actKeyword Keyword
 highlight default link actType Type
+highlight default link actBoolean Boolean
 highlight default link actNumber Number
+highlight default link actFloat Float
+highlight default link actString String
 highlight default link actComment Comment
+highlight default link actTodo Todo
 
 let b:current_syntax = "act"
