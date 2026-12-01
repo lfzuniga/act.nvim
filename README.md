@@ -1,2 +1,2 @@
-# act.nvim
+# ACT NVIM
 ACT file support for nvim
